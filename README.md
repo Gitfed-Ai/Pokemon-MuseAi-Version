@@ -14,6 +14,10 @@ Pokémon MuseAi Version is route stop 26 in Pokemon MuseAi Community by Git-FED.
 
 ![Pokémon MuseAi Version cover](assets/cover.svg)
 
+## Gallery
+
+![Pokémon MuseAi Version gallery card](assets/gallery.svg)
+
 Patch-only when available. Bring your own clean game copy. No ROM is hosted or included in this repository.
 
 ## Release
